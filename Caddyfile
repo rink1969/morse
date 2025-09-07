@@ -1,0 +1,6 @@
+:8088 {
+    bind 0.0.0.0
+    root * .
+    file_server browse
+    encode gzip
+}

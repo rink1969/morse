@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>莫斯码闪光灯</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>莫斯码闪光灯</h1>
+        <div class="input-section">
+            <label for="text-input">输入英文文本：</label>
+            <textarea id="text-input" placeholder="请输入英文字符..."></textarea>
+        </div>
+        <div class="morse-section">
+            <label>莫斯码转换结果：</label>
+            <div id="morse-output" class="morse-output"></div>
+        </div>
+        <div class="controls">
+            <button id="convert-btn" class="btn">转换为莫斯码</button>
+            <button id="flash-btn" class="btn">使用闪光灯发送</button>
+            <button id="stop-btn" class="btn btn-stop" disabled>停止发送</button>
+        </div>
+        <div class="status">
+            <p id="status-message">准备就绪</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
